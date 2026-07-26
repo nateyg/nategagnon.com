@@ -311,7 +311,10 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
 /* prev/next chevrons */
 .chev {
-  position: fixed;
+  /* absolute (not fixed) so the chevrons stay anchored to the icon's
+     document position and scroll away with it, rather than following the
+     viewport. setChevrons() sets `top` to the icon's absolute page Y. */
+  position: absolute;
   transform: translateY(-50%);
   z-index: 80;
   width: 44px; height: 44px;
