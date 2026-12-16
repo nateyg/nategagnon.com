@@ -1,6 +1,30 @@
 {
   "projects": [
     {
+      "slug": "finds",
+      "name": "finds",
+      "tag": "iOS",
+      "status": "coming soon",
+      "icon": "finds",
+      "description": "",
+      "links": []
+    },
+    {
+      "slug": "leonida-lookbook",
+      "name": "Leonida Lookbook",
+      "tag": "web",
+      "status": "live",
+      "icon": "flamingo",
+      "description": "The internet needed a runway for GTA 6, so I built one. Post your best Jason & Lucia fits, climb the Top Jasons, Lucias, and Couples charts, and let the internet decide who wore it best.",
+      "links": [
+        {
+          "label": "visit site",
+          "url": "https://leonidalookbook.com",
+          "style": "filled"
+        }
+      ]
+    },
+    {
       "slug": "checkmate-fm",
       "name": "Checkmate.fm",
       "tag": "web",
@@ -66,15 +90,6 @@
           "style": "filled"
         }
       ]
-    },
-    {
-      "slug": "archie",
-      "name": "Archie",
-      "tag": "web",
-      "status": "coming soon",
-      "icon": null,
-      "description": "",
-      "links": []
     }
   ]
 }
